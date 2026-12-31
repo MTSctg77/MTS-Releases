@@ -1,6 +1,6 @@
 # MTS Cinema
 
-Latest: **v2.1.1**
+Latest: **v2.1.2**
 
 Netflix-style original clean-room streaming app by MTS Smart Solution (own design/code, open/sample catalog — add your own legal content from Admin).
 
@@ -29,3 +29,5 @@ If you trust MTS, You can feel Safe & Secure
 - Telegram: https://t.me/mtsctg
 
 New in v2.1.1: long signed offline subscription code copy-paste redeem (3-96 months + Lifetime) alongside previous codes.
+
+App-based individual key security: signed codes are verified with this app's own public key; legacy shared-key codes still work. Other apps' keys cannot sign codes for this app.
