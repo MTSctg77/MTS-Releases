@@ -4,8 +4,8 @@
   "versionName": "1.8.9",
   "version": "1.8.9",
   "versionCode": 270,
-  "apkUrl": "https://drive.google.com/uc?export=download&id=1e8hGBB_PBNQRqj15tbaQnOjPlRVIT4Zy",
-  "sha256": "49744983d2e367d1c40c6530957bccce0e05f373d0e9c95747d0598bfc783349",
-  "notes": "VLC-style player controls + clean error card, Settings category pages with separate Server Setup page (home = toggles only), Browse crash guard, DNS/network-robust video load and download (IPv4, extractor retries, all player clients, no-cookies fallback). Signed codes, Lifetime, countdown, Update chooser preserved.",
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1TvpRqxcAsG3AwPl0NV8DiE12iP4zOmTE&export=download&confirm=t",
+  "sha256": "664ddc4c0d5a91d32b9fef5a930e0517ffba21ac2f27a802c2ec6dffbaeb72a6",
+  "notes": "VLC-style player controls + clean error card, Settings category pages with separate Server Setup page (home = toggles only), Browse crash guard, DNS/network-robust video load and download. Update fix: apkUrl now points at the direct APK file (was install ZIP, caused package parse error). Signed codes, Lifetime, countdown, Update chooser preserved.",
   "mandatory": false
 }
