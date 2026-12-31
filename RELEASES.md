@@ -2,12 +2,12 @@
 
 ## ⬇️ [Download All Apps — MTS App Releases (Google Drive)](https://drive.google.com/drive/folders/1ojLzLtTVizD_ZSkkY7PrVkCQg4ack7La)
 
-Updated: 2026-12-31
+Updated: 2027-01-01
 Public release repository: https://github.com/MTSctg77/MTS-Releases
 
 | Project | Latest version | Tag prefix | ⬇️ Direct download | Live preview |
 |---|---|---|---|---|
-| MTS Universal Downloader | v1.8.9 | `downloader-android-v` | [MTS-Universal-Downloader-v1.8.9.zip](https://drive.google.com/uc?export=download&id=1e8hGBB_PBNQRqj15tbaQnOjPlRVIT4Zy) | — |
+| MTS Universal Downloader | v1.8.10 | `downloader-android-v` | [MTS-Universal-Downloader-v1.8.10.zip](https://drive.google.com/uc?export=download&id=1dfJ_97kI4O8qXPRrwiWXmUNoqSJN07eL) | — |
 | MTS Remote Desktop | v5.9.9 | `remote-desktop-android-v` | [MTS-Remote-Desktop-v5.9.9-Install.zip](https://drive.google.com/uc?export=download&id=1vaF3NrJUSQd42aqTMTQz6Ifgk_ONG2zM) | — |
 | MTS Location Hub | v1.3.3 | `location-hub-android-v` | [MTS-Location-Hub-v1.3.3-Install.zip](https://drive.google.com/uc?export=download&id=1GR207C7rxKn8GNDOPxFlfduBl0NsBMvZ) | — |
 | MTS Board Books App | v1.3.6 | `board-books-android-v` | [MTS-Board-Books-App-v1.3.6-Install.zip](https://drive.google.com/uc?export=download&id=1Fbg2kMhJJ4Vzo4COHKlaMURK6V_gLvXe) | — |
