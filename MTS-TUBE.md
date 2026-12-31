@@ -1,12 +1,10 @@
 # MTS Tube
 
-Latest: **v1.1.1**
+Latest: **v1.1.2**
 
-Video playback fix: removed the dead demo stream that returned HTTP 403, added playable HLS/MP4 demo streams, loading state, automatic backup stream, Retry button, a real playing mini-player with pause/play and position resume, and direct MP4/HLS validation in Create.
+Update button on Home top, top bar, Account and Settings — checks GitHub Releases (`tube-android-v` tag prefix), shows current vs latest version, downloads the newer release when available. Premium Lifetime subscription code support added (secure hash-only verification in app). All previous features kept: playable HLS/MP4 demo streams, loading state, backup stream, Retry, real mini-player with resume, Shorts swipe player, Up next autoplay, playlists, notifications, trending, Live, Create/Upload MP4/HLS, PiP, speed, quality, captions, comments, account subscription with 30-day trial and Basic/Pro/Premium plans, dark/light theme, age PIN, block ads.
 
-Shorts swipe player, mini-player, Up next autoplay, playlists, notifications, trending, Live placeholder, Create/Upload, PiP, playback speed, quality selector, captions, background play, comments like/reply, account subscription, dark/light theme, age restriction PIN, block ads.
-
-Download: https://drive.google.com/uc?export=download&id=1q1_jyWIiCQgOi2IAK_bC19ivPDuVrmpY
+Download: https://drive.google.com/uc?export=download&id=1pJmQsRhVQ-JW1rT8PeagW2qVjdmLGMq1
 
 Developer: Md. Tipu Sultan, +8801828539177
 
