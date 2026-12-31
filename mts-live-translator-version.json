@@ -1,0 +1,9 @@
+{
+  "app": "MTS Live Translator",
+  "package": "com.mts.translator",
+  "versionName": "1.0.2",
+  "versionCode": 3,
+  "apkUrl": "https://drive.google.com/uc?export=download&id=1ZYinNZ6GlmFGkASOxRKSEHKyIdqTa0eP",
+  "notes": "Bug-fix: Update check এখন version JSON দিয়ে সত্যিই কাজ করে, spinner লেখা পড়া যায়, voice cancel/caption, backend settings auto-save, LibreTranslate key warning, bot fix।",
+  "mandatory": false
+}
