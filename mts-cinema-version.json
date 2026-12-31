@@ -1,9 +1,9 @@
 {
   "app": "MTS Cinema",
   "package": "com.mts.cinema",
-  "versionName": "2.0.1",
-  "versionCode": 4,
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1TsAvlGeYsxIJodtrG8vE75o-BND3H4E_&export=download&confirm=t",
-  "notes": "⬆ Update button এখন Home-এর উপরে সবসময় দেখা যাবে। চাপলেই নতুন version check, download ও install হবে।",
+  "versionName": "2.0.2",
+  "versionCode": 5,
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1UwxlrNMXwgmi7Ukl09PfQqnh8ET63s_J&export=download&confirm=t",
+  "notes": "Premium Lifetime subscription support + ⬆ Update button Home-এর উপরে সবসময় visible। চাপলেই নতুন version check, download ও install হবে।",
   "mandatory": false
 }
