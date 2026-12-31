@@ -1,11 +1,11 @@
 {
   "app": "MTS Universal Downloader",
   "package": "com.mts.universaldownloader",
-  "versionName": "1.8.8",
-  "version": "1.8.8",
-  "versionCode": 260,
-  "apkUrl": "https://drive.google.com/uc?export=download&id=1BmzspXJbdjyOVTPfn9ztZEAHYh0YexAj",
-  "sha256": "8fc209070532bde71eeec447d186755c7df5bc7f6a5afbb0a7c7e34b14fa0f74",
-  "notes": "Signed offline subscription code support: long copy-paste code redeem (3-96 months + Lifetime), stacking, live countdown, clock guard, Bengali messages. Previous codes, trial, Update button and professional UI preserved.",
+  "versionName": "1.8.9",
+  "version": "1.8.9",
+  "versionCode": 270,
+  "apkUrl": "https://drive.google.com/uc?export=download&id=1e8hGBB_PBNQRqj15tbaQnOjPlRVIT4Zy",
+  "sha256": "49744983d2e367d1c40c6530957bccce0e05f373d0e9c95747d0598bfc783349",
+  "notes": "VLC-style player controls + clean error card, Settings category pages with separate Server Setup page (home = toggles only), Browse crash guard, DNS/network-robust video load and download (IPv4, extractor retries, all player clients, no-cookies fallback). Signed codes, Lifetime, countdown, Update chooser preserved.",
   "mandatory": false
 }
