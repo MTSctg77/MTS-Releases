@@ -24,7 +24,7 @@ Updated: 2026-12-31
 | MTS ASPI Clone | v1.0.1 | [MTS-ASPI-Clone-PHP-MySQL-v1.0.1.zip](https://drive.google.com/uc?export=download&id=1_SzuxEpfrw40na8Ns0hOvyvQPfCFPiiO) | https://mtsctg77.github.io/MTS-ASPI-Clone-Preview/ |
 | MTS Live Translator | v1.1.3 | [MTS-Live-Translator-v1.1.3-Install.zip](https://drive.google.com/uc?export=download&id=1BRfQ03Lz5arkQUNMMhgM6o7U756cmDKl) | [MTS-LIVE-TRANSLATOR.md](MTS-LIVE-TRANSLATOR.md) |
 | MTS Tube | v1.2.2 | [MTS-Tube-v1.2.2-Install.zip](https://drive.google.com/uc?export=download&id=1HjoNmBJvkrhxeH31Pp4ZYqm3znzF0XCZ) | [MTS-TUBE.md](MTS-TUBE.md) |
-| MTS Cinema | v2.1.2 | [MTS-Cinema-v2.1.2-Install.zip](https://drive.google.com/uc?export=download&id=15m4vkRM24Plt3Vz28PAcrz6_bDXOhwjy) | [MTS-CINEMA.md](MTS-CINEMA.md) |
+| MTS Cinema | v2.1.4 | [MTS-Cinema-v2.1.4-Install.zip](https://drive.usercontent.google.com/download?id=1V-XZ5sUY0Q9VzUE_A4BkOVNGd_1Rv9eQ&export=download&confirm=t) | [MTS-CINEMA.md](MTS-CINEMA.md) |
 
 Full index with release tag prefixes: [RELEASES.md](RELEASES.md)
 

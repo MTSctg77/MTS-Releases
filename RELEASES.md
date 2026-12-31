@@ -15,7 +15,7 @@ Public release repository: https://github.com/MTSctg77/MTS-Releases
 | MTS Pachanda Clone | v1.1.2 | `pachanda-v` | [MTS-Pachanda-Clone-v1.1.2.zip](https://drive.google.com/uc?export=download&id=1IuHIa0xPwsPVsLPQCJE383CXlaZRjKq7) | https://mtsctg77.github.io/MTS-Pachanda-Clone-Preview/ |
 | MTS ASPI Clone | v1.0.1 | `aspi-clone-v` | [MTS-ASPI-Clone-PHP-MySQL-v1.0.1.zip](https://drive.google.com/uc?export=download&id=1_SzuxEpfrw40na8Ns0hOvyvQPfCFPiiO) | https://mtsctg77.github.io/MTS-ASPI-Clone-Preview/ |
 | MTS Tube | v1.2.3 | `tube-android-v` | [MTS-Tube-v1.2.3-Install.zip](https://drive.google.com/uc?export=download&id=1QfXImuoS-b-xZIpAWqfMXt1eleawiwH4) | [MTS-TUBE.md](MTS-TUBE.md) |
-| MTS Cinema | v2.1.3 | `cinema-android-v` | [MTS-Cinema-v2.1.3-Install.zip](https://drive.google.com/uc?export=download&id=1ySQ90eUBVH9kXyh_rKNi3qUbSmUZ61cX) | [MTS-CINEMA.md](MTS-CINEMA.md) |
+| MTS Cinema | v2.1.4 | `cinema-android-v` | [MTS-Cinema-v2.1.4-Install.zip](https://drive.usercontent.google.com/download?id=1V-XZ5sUY0Q9VzUE_A4BkOVNGd_1Rv9eQ&export=download&confirm=t) | [MTS-CINEMA.md](MTS-CINEMA.md) |
 | MTS Live Translator | v1.1.4 | `translator-android-v` | [MTS-Live-Translator-v1.1.4-Install.zip](https://drive.google.com/uc?export=download&id=1Xx_KGeNiLmdPGoBrg3OMh-YMjzxAHt5V) | [MTS-LIVE-TRANSLATOR.md](MTS-LIVE-TRANSLATOR.md) |
 
 Developer: Md. Tipu Sultan, +8801828539177
