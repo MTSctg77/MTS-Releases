@@ -1,9 +1,9 @@
 {
   "app": "MTS Cinema",
   "package": "com.mts.cinema",
-  "versionName": "2.1.3",
-  "versionCode": 10,
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1ItBuVTkYiz6UKvZCBg1Zv3YnZarT5NVM&export=download&confirm=t",
-  "notes": "Corrective: ONE shared MTS key: all MTS apps verify signed codes with the same shared public key; the appId inside the signed payload prevents cross-app use. Existing shared-key codes, 3-96 months + Lifetime, stacking, live countdown, clock guard, short codes, trial, Update button and professional UI preserved.",
+  "versionName": "2.1.4",
+  "versionCode": 11,
+  "apkUrl": "https://drive.usercontent.google.com/download?id=18CejRzKwBsWURS09BriIikeAIRsxTZNt&export=download&confirm=t",
+  "notes": "Update parse-error fix: downloaded update file is validated as a real newer MTS Cinema APK before install, Drive links auto-fixed, GitHub/Telegram update choice. UI fixes: top bar plan pill no longer clipped, hero duplicate ghost text removed, Top 10 tiles show title + number badge. Shared-key codes, countdown, Lifetime, trial and professional UI preserved.",
   "mandatory": false
 }

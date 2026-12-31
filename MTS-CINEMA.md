@@ -1,6 +1,6 @@
 # MTS Cinema
 
-Latest: **v2.1.3**
+Latest: **v2.1.4**
 
 Netflix-style original clean-room streaming app by MTS Smart Solution (own design/code, open/sample catalog — add your own legal content from Admin).
 
@@ -13,9 +13,10 @@ Also: duration subscription codes (3–96 months, hash-only) with live internal 
 - Player seek/speed/fullscreen/progress, offline Downloads
 - Admin add/edit/delete + JSON import/export for your own legal content
 - Subscription trial/duration-code/Lifetime redeem with live countdown, age PIN, notifications, settings
-- Installs over v2.0.3 keeping data/plan
+- Installs over v2.1.3/v2.1.2 keeping data/plan/trial
 
-Download APK: https://drive.google.com/uc?export=download&id=1ySQ90eUBVH9kXyh_rKNi3qUbSmUZ61cX
+Download APK: https://drive.usercontent.google.com/download?id=18CejRzKwBsWURS09BriIikeAIRsxTZNt&export=download&confirm=t
+Install zip: https://drive.google.com/file/d/1V-XZ5sUY0Q9VzUE_A4BkOVNGd_1Rv9eQ/view?usp=drivesdk
 All apps (Drive, MTS Releases): https://drive.google.com/drive/folders/1ojLzLtTVizD_ZSkkY7PrVkCQg4ack7La
 Telegram: https://t.me/mtsctg
 
@@ -31,3 +32,5 @@ If you trust MTS, You can feel Safe & Secure
 New in v2.1.1: long signed offline subscription code copy-paste redeem (3-96 months + Lifetime) alongside previous codes.
 
 ONE shared MTS key: all MTS apps verify signed codes with the same shared public key; the appId inside the signed payload prevents cross-app use. Existing shared-key codes, 3-96 months + Lifetime, stacking, live countdown, clock guard, short codes, trial, Update button and professional UI preserved.
+
+New in v2.1.4: update parse-error fix (downloaded file validated as real newer APK before install, Drive link auto-fix, GitHub/Telegram update choice) and UI fixes (top bar plan pill not clipped, hero ghost text removed, Top 10 title + number badge).
