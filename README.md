@@ -10,16 +10,15 @@ Updated: 2026-12-31
 
 | Project | Latest version | Download (Google Drive) | Live preview |
 |---|---|---|---|
-| MTS Universal Downloader | v1.7.0 | [MTS-Universal-Downloader-v1.7.0.zip](https://drive.google.com/file/d/1ujyvAwIGcedxWpbALCJiqAuf9946Lu3L/view?usp=drivesdk) | — |
-| MTS Remote Desktop | v5.9.4 | [MTS-Remote-Desktop-v5.9.4.zip](https://drive.google.com/file/d/1Xb7AfqJ9h3KDkxC_O_TA5vc63VZzdyc_/view?usp=drivesdk) | — |
-| MTS Location Hub | v1.0.0 | [MTS-Location-Hub-v1.0.0.zip](https://drive.google.com/file/d/13L5TrdKmzCNivvLxulj3dwe3MByswBFd/view?usp=drivesdk) | — |
-| MTS Board Books App | v1.2.2 | [MTS-Board-Books-App-v1.2.2.zip](https://drive.google.com/file/d/1f8UxlN--TgfhfSMv--46-Uq206yp_9Q2/view?usp=drivesdk) | — |
-| MTS HR Management | v1.0.9 | [MTS-HR-Management-v1.0.9.zip](https://drive.google.com/file/d/1YqIHfQ6r82pWVQeca3IQ7IhOXMxBvt25/view?usp=drivesdk) | https://mtsctg77.github.io/MTS-HR-Management-Preview/ |
-| MTS Pachanda Clone | v1.1.2 | [MTS-Pachanda-Clone-v1.1.2.zip](https://drive.google.com/file/d/1_-gX7zZL01pLIoMhH4zUwUUUF21OAdpv/view?usp=drivesdk) | https://mtsctg77.github.io/MTS-Pachanda-Clone-Preview/ |
-| MTS ASPI Clone | v1.0.1 | [MTS-ASPI-Clone-PHP-MySQL-v1.0.1.zip](https://drive.google.com/file/d/11QoKma_0jZ0MnzHlmXJik_9jcgOsHDDg/view?usp=drivesdk) | https://mtsctg77.github.io/MTS-ASPI-Clone-Preview/ |
+| MTS Universal Downloader | v1.7.0 | [MTS-Universal-Downloader-v1.7.0.zip](https://drive.google.com/file/d/1rH0rCtCpKb3fzSpOVE_uciMypCtobq--/view?usp=drivesdk) | — |
+| MTS Remote Desktop | v5.9.4 | [MTS-Remote-Desktop-v5.9.4.zip](https://drive.google.com/file/d/1l_dWvGnTQ9uB7CGqhnfTIked2tEUJMWX/view?usp=drivesdk) | — |
+| MTS Location Hub | v1.0.0 | [MTS-Location-Hub-v1.0.0.zip](https://drive.google.com/file/d/1mZSah_jkcIS21Yf9b--hydj3xOHVvzu3/view?usp=drivesdk) | — |
+| MTS Board Books App | v1.2.2 | [MTS-Board-Books-App-v1.2.2.zip](https://drive.google.com/file/d/1eiNYCiwQsRieZUUewRNFW_ii4wD3PF7N/view?usp=drivesdk) | — |
+| MTS HR Management | v1.0.9 | [MTS-HR-Management-v1.0.9.zip](https://drive.google.com/file/d/1O5URrGNJY5sMS2M4LJ53v7LIhow61iV0/view?usp=drivesdk) | https://mtsctg77.github.io/MTS-HR-Management-Preview/ |
+| MTS Pachanda Clone | v1.1.2 | [MTS-Pachanda-Clone-v1.1.2.zip](https://drive.google.com/file/d/1IuHIa0xPwsPVsLPQCJE383CXlaZRjKq7/view?usp=drivesdk) | https://mtsctg77.github.io/MTS-Pachanda-Clone-Preview/ |
+| MTS ASPI Clone | v1.0.1 | [MTS-ASPI-Clone-PHP-MySQL-v1.0.1.zip](https://drive.google.com/file/d/1_SzuxEpfrw40na8Ns0hOvyvQPfCFPiiO/view?usp=drivesdk) | https://mtsctg77.github.io/MTS-ASPI-Clone-Preview/ |
 
-All project folders (latest version only, with source/raw files and building
-guidelines): https://drive.google.com/drive/folders/1EJVG2JStiHVSoBYp9jioyg2Nt6NpMr0W
+Public release folder (latest release files only): https://drive.google.com/drive/folders/1ojLzLtTVizD_ZSkkY7PrVkCQg4ack7La
 
 Full index with release tag prefixes: [RELEASES.md](RELEASES.md)
 
