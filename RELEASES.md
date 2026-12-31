@@ -16,6 +16,7 @@ Public release repository: https://github.com/MTSctg77/MTS-Releases
 | MTS ASPI Clone | v1.0.1 | `aspi-clone-v` | [MTS-ASPI-Clone-PHP-MySQL-v1.0.1.zip](https://drive.google.com/uc?export=download&id=1_SzuxEpfrw40na8Ns0hOvyvQPfCFPiiO) | https://mtsctg77.github.io/MTS-ASPI-Clone-Preview/ |
 | MTS Tube | v1.1.2 | `tube-android-v` | [MTS-Tube-v1.1.2-Install.zip](https://drive.google.com/uc?export=download&id=1pJmQsRhVQ-JW1rT8PeagW2qVjdmLGMq1) | [MTS-TUBE.md](MTS-TUBE.md) |
 | MTS Cinema | v2.0.2 | `cinema-android-v` | [MTS-Cinema-v2.0.2.apk](https://drive.usercontent.google.com/download?id=1UwxlrNMXwgmi7Ukl09PfQqnh8ET63s_J&export=download&confirm=t) | [MTS-CINEMA.md](MTS-CINEMA.md) |
+| MTS Live Translator | v1.0.2 | `translator-android-v` | [MTS-Live-Translator-v1.0.2-Install.zip](https://drive.google.com/uc?export=download&id=1ZYinNZ6GlmFGkASOxRKSEHKyIdqTa0eP) | [MTS-LIVE-TRANSLATOR.md](MTS-LIVE-TRANSLATOR.md) |
 
 Developer: Md. Tipu Sultan, +8801828539177
 Facebook www.fb.com/mrmtsctg/ | WhatsApp www.wa.me/+8801828539177/ | YouTube www.youtube.com/@mtsctg/ | Telegram https://t.me/mtsctg
