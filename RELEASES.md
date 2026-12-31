@@ -8,8 +8,8 @@ Public release repository: https://github.com/MTSctg77/MTS-Releases
 | Project | Latest version | Tag prefix | ⬇️ Direct download | Live preview |
 |---|---|---|---|---|
 | MTS Universal Downloader | v1.8.5 | `downloader-android-v` | [MTS-Universal-Downloader-v1.8.5.zip](https://drive.google.com/uc?export=download&id=1qJ6g2AxAVK5u_JR2NiSscbUOYvG2i-B4) | — |
-| MTS Remote Desktop | v5.9.5 | `remote-desktop-android-v` | [MTS-Remote-Desktop-v5.9.5-Install.zip](https://drive.google.com/uc?export=download&id=14qKtDsdGcdegtB_IDLghicHVPyRL4FKm) | — |
-| MTS Location Hub | v1.2.0 | `location-hub-android-v` | [MTS-Location-Hub-v1.2.0-Install.zip](https://drive.google.com/uc?export=download&id=1KyyejpH-BNLSN2chEO5eecjKn124yfVe) | — |
+| MTS Remote Desktop | v5.9.6 | `remote-desktop-android-v` | [MTS-Remote-Desktop-v5.9.6-Install.zip](https://drive.google.com/uc?export=download&id=10mEE-3cxBykuwrJBL0sAnv9yLHciQWGd) | — |
+| MTS Location Hub | v1.0.0 | `location-hub-v` | [MTS-Location-Hub-v1.0.0.zip](https://drive.google.com/uc?export=download&id=1mZSah_jkcIS21Yf9b--hydj3xOHVvzu3) | — |
 | MTS Board Books App | v1.3.1 | `board-books-android-v` | [MTS-Board-Books-App-v1.3.1-Install.zip](https://drive.google.com/uc?export=download&id=1jLrhk_qwPQkocw1GorzkHtPSguHd5kdB) | — |
 | MTS HR Management | v1.0.9 | `hr-management-v` | [MTS-HR-Management-v1.0.9.zip](https://drive.google.com/uc?export=download&id=1O5URrGNJY5sMS2M4LJ53v7LIhow61iV0) | https://mtsctg77.github.io/MTS-HR-Management-Preview/ |
 | MTS Pachanda Clone | v1.1.2 | `pachanda-v` | [MTS-Pachanda-Clone-v1.1.2.zip](https://drive.google.com/uc?export=download&id=1IuHIa0xPwsPVsLPQCJE383CXlaZRjKq7) | https://mtsctg77.github.io/MTS-Pachanda-Clone-Preview/ |
