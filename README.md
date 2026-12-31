@@ -15,7 +15,7 @@ Updated: 2026-12-31
 
 | Project | Latest version | ⬇️ Direct download | Live preview |
 |---|---|---|---|
-| MTS Universal Downloader | v1.8.2 | [MTS-Universal-Downloader-v1.8.2.zip](https://drive.google.com/uc?export=download&id=1LPM5VneW-j5zfj6SliBI17lZh0G-nxU3) | — |
+| MTS Universal Downloader | v1.8.3 | [MTS-Universal-Downloader-v1.8.3.zip](https://drive.google.com/uc?export=download&id=1TCcHt88NToQr20DjUDEjP2SUXMGJTF4c) | — |
 | MTS Remote Desktop | v5.9.5 | [MTS-Remote-Desktop-v5.9.5-Install.zip](https://drive.google.com/uc?export=download&id=14qKtDsdGcdegtB_IDLghicHVPyRL4FKm) | — |
 | MTS Location Hub | v1.0.0 | [MTS-Location-Hub-v1.0.0.zip](https://drive.google.com/uc?export=download&id=1mZSah_jkcIS21Yf9b--hydj3xOHVvzu3) | — |
 | MTS Board Books App | v1.3.1 | [MTS-Board-Books-App-v1.3.1-Install.zip](https://drive.google.com/uc?export=download&id=1jLrhk_qwPQkocw1GorzkHtPSguHd5kdB) | — |
