@@ -7,7 +7,7 @@ Public release repository: https://github.com/MTSctg77/MTS-Releases
 
 | Project | Latest version | Tag prefix | ⬇️ Direct download | Live preview |
 |---|---|---|---|---|
-| MTS Universal Downloader | v1.8.8 | `downloader-android-v` | [MTS-Universal-Downloader-v1.8.8.zip](https://drive.google.com/uc?export=download&id=1BmzspXJbdjyOVTPfn9ztZEAHYh0YexAj) | — |
+| MTS Universal Downloader | v1.8.9 | `downloader-android-v` | [MTS-Universal-Downloader-v1.8.9.zip](https://drive.google.com/uc?export=download&id=1e8hGBB_PBNQRqj15tbaQnOjPlRVIT4Zy) | — |
 | MTS Remote Desktop | v5.9.9 | `remote-desktop-android-v` | [MTS-Remote-Desktop-v5.9.9-Install.zip](https://drive.google.com/uc?export=download&id=1vaF3NrJUSQd42aqTMTQz6Ifgk_ONG2zM) | — |
 | MTS Location Hub | v1.3.3 | `location-hub-android-v` | [MTS-Location-Hub-v1.3.3-Install.zip](https://drive.google.com/uc?export=download&id=1GR207C7rxKn8GNDOPxFlfduBl0NsBMvZ) | — |
 | MTS Board Books App | v1.3.6 | `board-books-android-v` | [MTS-Board-Books-App-v1.3.6-Install.zip](https://drive.google.com/uc?export=download&id=1Fbg2kMhJJ4Vzo4COHKlaMURK6V_gLvXe) | — |
