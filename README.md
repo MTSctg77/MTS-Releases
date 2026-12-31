@@ -18,7 +18,7 @@ Updated: 2026-12-31
 | MTS Universal Downloader | v1.8.4 | [MTS-Universal-Downloader-v1.8.4.zip](https://drive.google.com/uc?export=download&id=1b4-9dD-63ydWfwr5Dm5qIGW00HhxDtk2) | — |
 | MTS Remote Desktop | v5.9.5 | [MTS-Remote-Desktop-v5.9.5-Install.zip](https://drive.google.com/uc?export=download&id=14qKtDsdGcdegtB_IDLghicHVPyRL4FKm) | — |
 | MTS Location Hub | v1.0.0 | [MTS-Location-Hub-v1.0.0.zip](https://drive.google.com/uc?export=download&id=1mZSah_jkcIS21Yf9b--hydj3xOHVvzu3) | — |
-| MTS Board Books App | v1.3.1 | [MTS-Board-Books-App-v1.3.1-Install.zip](https://drive.google.com/uc?export=download&id=1jLrhk_qwPQkocw1GorzkHtPSguHd5kdB) | — |
+| MTS Board Books App | v1.3.2 | [MTS-Board-Books-App-v1.3.2-Install.zip (Drive folder)](https://drive.google.com/drive/folders/1ojLzLtTVizD_ZSkkY7PrVkCQg4ack7La) | — |
 | MTS HR Management | v1.0.9 | [MTS-HR-Management-v1.0.9.zip](https://drive.google.com/uc?export=download&id=1O5URrGNJY5sMS2M4LJ53v7LIhow61iV0) | https://mtsctg77.github.io/MTS-HR-Management-Preview/ |
 | MTS Pachanda Clone | v1.1.2 | [MTS-Pachanda-Clone-v1.1.2.zip](https://drive.google.com/uc?export=download&id=1IuHIa0xPwsPVsLPQCJE383CXlaZRjKq7) | https://mtsctg77.github.io/MTS-Pachanda-Clone-Preview/ |
 | MTS ASPI Clone | v1.0.1 | [MTS-ASPI-Clone-PHP-MySQL-v1.0.1.zip](https://drive.google.com/uc?export=download&id=1_SzuxEpfrw40na8Ns0hOvyvQPfCFPiiO) | https://mtsctg77.github.io/MTS-ASPI-Clone-Preview/ |
