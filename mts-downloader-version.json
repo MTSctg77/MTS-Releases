@@ -1,11 +1,11 @@
 {
   "app": "MTS Universal Downloader",
   "package": "com.mts.universaldownloader",
-  "versionName": "1.8.4",
-  "version": "1.8.4",
-  "versionCode": 220,
-  "apkUrl": "https://drive.usercontent.google.com/download?id=19MSYIxMvSCPEcXmGrzk7ISJAy2xZsWCQ&export=download&confirm=t",
-  "sha256": "8aa8b02afadd5228789fb8f0c6dedc35350fdeb5f5cb0af8706e032bf8166226",
-  "notes": "Update button fix: GitHub Releases + fallback version.json check, download progress, SHA-256 verified install. v1.8.4 একবার file থেকে install করুন, এরপর update button দিয়েই হবে।",
+  "versionName": "1.8.5",
+  "version": "1.8.5",
+  "versionCode": 230,
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1e-FDA79M5ectndU8BlhBOU0RGUJqiBms&export=download&confirm=t",
+  "sha256": "56d594b84017719cd03bd55db1b4729c2b29c937a0b983f447666ad77b2f8edb",
+  "notes": "v1.8.5: Home engine self-heal (corrupt yt-dlp auto-repair), Browse WebView crash fix, honest update message, Update source chooser (GitHub/Telegram), single Update button in Settings About section, voice dropdown.",
   "mandatory": false
 }
