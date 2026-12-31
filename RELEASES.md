@@ -9,12 +9,12 @@ Public release repository: https://github.com/MTSctg77/MTS-Releases
 |---|---|---|---|---|
 | MTS Universal Downloader | v1.8.5 | `downloader-android-v` | [MTS-Universal-Downloader-v1.8.5.zip](https://drive.google.com/uc?export=download&id=1qJ6g2AxAVK5u_JR2NiSscbUOYvG2i-B4) | — |
 | MTS Remote Desktop | v5.9.6 | `remote-desktop-android-v` | [MTS-Remote-Desktop-v5.9.6-Install.zip](https://drive.google.com/uc?export=download&id=10mEE-3cxBykuwrJBL0sAnv9yLHciQWGd) | — |
-| MTS Location Hub | v1.2.0 | `location-hub-android-v` | [MTS-Location-Hub-v1.2.0-Install.zip](https://drive.google.com/uc?export=download&id=1KyyejpH-BNLSN2chEO5eecjKn124yfVe) | — |
+| MTS Location Hub | v1.0.0 | `location-hub-v` | [MTS-Location-Hub-v1.0.0.zip](https://drive.google.com/uc?export=download&id=1mZSah_jkcIS21Yf9b--hydj3xOHVvzu3) | — |
 | MTS Board Books App | v1.3.1 | `board-books-android-v` | [MTS-Board-Books-App-v1.3.1-Install.zip](https://drive.google.com/uc?export=download&id=1jLrhk_qwPQkocw1GorzkHtPSguHd5kdB) | — |
 | MTS HR Management | v1.0.9 | `hr-management-v` | [MTS-HR-Management-v1.0.9.zip](https://drive.google.com/uc?export=download&id=1O5URrGNJY5sMS2M4LJ53v7LIhow61iV0) | https://mtsctg77.github.io/MTS-HR-Management-Preview/ |
 | MTS Pachanda Clone | v1.1.2 | `pachanda-v` | [MTS-Pachanda-Clone-v1.1.2.zip](https://drive.google.com/uc?export=download&id=1IuHIa0xPwsPVsLPQCJE383CXlaZRjKq7) | https://mtsctg77.github.io/MTS-Pachanda-Clone-Preview/ |
 | MTS ASPI Clone | v1.0.1 | `aspi-clone-v` | [MTS-ASPI-Clone-PHP-MySQL-v1.0.1.zip](https://drive.google.com/uc?export=download&id=1_SzuxEpfrw40na8Ns0hOvyvQPfCFPiiO) | https://mtsctg77.github.io/MTS-ASPI-Clone-Preview/ |
-| MTS Tube | v1.1.2 | `tube-android-v` | [MTS-Tube-v1.1.2-Install.zip](https://drive.google.com/uc?export=download&id=1pJmQsRhVQ-JW1rT8PeagW2qVjdmLGMq1) | [MTS-TUBE.md](MTS-TUBE.md) |
+| MTS Tube | v1.1.3 | `tube-android-v` | [MTS-Tube-v1.1.3-Install.zip](https://drive.google.com/uc?export=download&id=1jzWoW3X7mbEct3pdg-w9YsIedzT_JKf6) | [MTS-TUBE.md](MTS-TUBE.md) |
 | MTS Cinema | v2.0.2 | `cinema-android-v` | [MTS-Cinema-v2.0.2.apk](https://drive.usercontent.google.com/download?id=1UwxlrNMXwgmi7Ukl09PfQqnh8ET63s_J&export=download&confirm=t) | [MTS-CINEMA.md](MTS-CINEMA.md) |
 | MTS Live Translator | v1.0.2 | `translator-android-v` | [MTS-Live-Translator-v1.0.2-Install.zip](https://drive.google.com/uc?export=download&id=1ZYinNZ6GlmFGkASOxRKSEHKyIdqTa0eP) | [MTS-LIVE-TRANSLATOR.md](MTS-LIVE-TRANSLATOR.md) |
 
