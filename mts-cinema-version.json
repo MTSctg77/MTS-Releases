@@ -1,9 +1,9 @@
 {
   "app": "MTS Cinema",
   "package": "com.mts.cinema",
-  "versionName": "2.0.2",
-  "versionCode": 5,
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1UwxlrNMXwgmi7Ukl09PfQqnh8ET63s_J&export=download&confirm=t",
-  "notes": "Premium Lifetime subscription support + ⬆ Update button Home-এর উপরে সবসময় visible। চাপলেই নতুন version check, download ও install হবে।",
+  "versionName": "2.0.3",
+  "versionCode": 6,
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1M0Cnr6e4Di6VC6wrJEAL9dfozY-AXcEi&export=download&confirm=t",
+  "notes": "Duration subscription code (3/6/12/24/36/48/60/72/84/96 মাস) redeem করলেই live countdown শুরু — Subscription page-এ দিন/ঘণ্টা/মিনিট/সেকেন্ড বাকি সময় ও expiry date দেখায়, stacking renewal ও clock guard সহ। ⬆ Update button আগের মতোই।",
   "mandatory": false
 }
