@@ -23,7 +23,7 @@ Updated: 2026-12-31
 | MTS Pachanda Clone | v1.1.2 | [MTS-Pachanda-Clone-v1.1.2.zip](https://drive.google.com/uc?export=download&id=1IuHIa0xPwsPVsLPQCJE383CXlaZRjKq7) | https://mtsctg77.github.io/MTS-Pachanda-Clone-Preview/ |
 | MTS ASPI Clone | v1.0.1 | [MTS-ASPI-Clone-PHP-MySQL-v1.0.1.zip](https://drive.google.com/uc?export=download&id=1_SzuxEpfrw40na8Ns0hOvyvQPfCFPiiO) | https://mtsctg77.github.io/MTS-ASPI-Clone-Preview/ |
 | MTS Tube | v1.1.1 | [MTS-Tube-v1.1.1-Install.zip](https://drive.google.com/uc?export=download&id=1q1_jyWIiCQgOi2IAK_bC19ivPDuVrmpY) | [MTS-TUBE.md](MTS-TUBE.md) |
-| MTS Cinema | v2.0.0 | [MTS-Cinema-v2.0.0-Install.zip](https://drive.google.com/uc?export=download&id=1UgvHRRvexG0-cJJJ8v7ubqrVMZhuIEyw) | [MTS-CINEMA.md](MTS-CINEMA.md) |
+| MTS Cinema | v2.0.1 | [MTS-Cinema-v2.0.1.apk](https://drive.usercontent.google.com/download?id=1TsAvlGeYsxIJodtrG8vE75o-BND3H4E_&export=download&confirm=t) | [MTS-CINEMA.md](MTS-CINEMA.md) |
 
 Full index with release tag prefixes: [RELEASES.md](RELEASES.md)
 
