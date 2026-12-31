@@ -1,9 +1,9 @@
 {
   "app": "MTS Cinema",
   "package": "com.mts.cinema",
-  "versionName": "2.1.0",
-  "versionCode": 7,
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1TZ3S1ItC6x52jzlRSqQHl-BL6AskSpaX&export=download&confirm=t",
-  "notes": "Professional interface redesign: scattered button nei, sob related button section card-e grouped aligned row/grid-e; sob on/off setting round slide toggle switch; maturity/quality/theme/genre dropdown list. Subscription countdown, duration code o Lifetime ager motoi. ⬆ Update button ager motoi.",
+  "versionName": "2.1.1",
+  "versionCode": 8,
+  "apkUrl": "https://drive.google.com/uc?export=download&id=1TgxXzxyFIA9iBuWXrrPC_3_MHtsXXCbk",
+  "notes": "Signed offline subscription code support: long copy-paste code redeem (3-96 months + Lifetime), stacking, live countdown, clock guard, Bengali messages. Previous codes, trial, Update button and professional UI preserved.",
   "mandatory": false
 }

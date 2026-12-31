@@ -1,11 +1,11 @@
 {
   "app": "MTS Universal Downloader",
   "package": "com.mts.universaldownloader",
-  "versionName": "1.8.7",
-  "version": "1.8.7",
-  "versionCode": 250,
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1PPI_e8Q5FlcxmGrmEjzHgIz5rdA6429n&export=download&confirm=t",
-  "sha256": "b1d985adb7f7557a42ed7e34c17c6b6f77d1639bd2945f1605105b1bea0e17ec",
-  "notes": "v1.8.7: player duplicate controls removed (CC/Aspect/PiP bottom row only; Auto Play/Background play Control settings Switch only), Resolution/Speed dropdown lists, captions voice list deduped, telegram app_version 1.8.7. Subscription countdown/Lifetime, credit/links, single Update button unchanged; installs over v1.8.6 keeping data/plan.",
+  "versionName": "1.8.8",
+  "version": "1.8.8",
+  "versionCode": 260,
+  "apkUrl": "https://drive.google.com/uc?export=download&id=1BmzspXJbdjyOVTPfn9ztZEAHYh0YexAj",
+  "sha256": "8fc209070532bde71eeec447d186755c7df5bc7f6a5afbb0a7c7e34b14fa0f74",
+  "notes": "Signed offline subscription code support: long copy-paste code redeem (3-96 months + Lifetime), stacking, live countdown, clock guard, Bengali messages. Previous codes, trial, Update button and professional UI preserved.",
   "mandatory": false
 }

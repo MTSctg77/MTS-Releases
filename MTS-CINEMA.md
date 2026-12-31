@@ -1,6 +1,6 @@
 # MTS Cinema
 
-Latest: **v2.1.0**
+Latest: **v2.1.1**
 
 Netflix-style original clean-room streaming app by MTS Smart Solution (own design/code, open/sample catalog — add your own legal content from Admin).
 
@@ -15,7 +15,7 @@ Also: duration subscription codes (3–96 months, hash-only) with live internal 
 - Subscription trial/duration-code/Lifetime redeem with live countdown, age PIN, notifications, settings
 - Installs over v2.0.3 keeping data/plan
 
-Download APK: https://drive.usercontent.google.com/download?id=1TZ3S1ItC6x52jzlRSqQHl-BL6AskSpaX&export=download&confirm=t
+Download APK: https://drive.google.com/uc?export=download&id=1TgxXzxyFIA9iBuWXrrPC_3_MHtsXXCbk
 All apps (Drive, MTS Releases): https://drive.google.com/drive/folders/1ojLzLtTVizD_ZSkkY7PrVkCQg4ack7La
 Telegram: https://t.me/mtsctg
 
@@ -27,3 +27,5 @@ If you trust MTS, You can feel Safe & Secure
 - WhatsApp: www.wa.me/+8801828539177/
 - YouTube: www.youtube.com/@mtsctg/
 - Telegram: https://t.me/mtsctg
+
+New in v2.1.1: long signed offline subscription code copy-paste redeem (3-96 months + Lifetime) alongside previous codes.

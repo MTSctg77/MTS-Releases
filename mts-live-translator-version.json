@@ -1,9 +1,9 @@
 {
   "app": "MTS Live Translator",
   "package": "com.mts.translator",
-  "versionName": "1.1.1",
-  "versionCode": 6,
-  "apkUrl": "https://drive.google.com/uc?export=download&id=1Q9OKjZ9uOi_Qow9z5TIjamhQrg7zz7JE",
-  "notes": "পুরো interface professional redesign: navy/teal premium design, ৪টি tab, কোনো ছড়ানো button নয়, bubble toggle switch ও panel, নতুন icon। Subscription countdown ও Lifetime আগের মতোই।",
+  "versionName": "1.1.2",
+  "versionCode": 7,
+  "apkUrl": "https://drive.google.com/uc?export=download&id=13wIieF4Lqnx-mm7fiz2gvVgsuFWlEN2X",
+  "notes": "Signed offline subscription code support: long copy-paste code redeem (3-96 months + Lifetime), stacking, live countdown, clock guard, Bengali messages. Previous codes, trial, Update button and professional UI preserved.",
   "mandatory": false
 }
