@@ -22,7 +22,7 @@ Updated: 2026-12-31
 | MTS HR Management | v1.0.9 | [MTS-HR-Management-v1.0.9.zip](https://drive.google.com/uc?export=download&id=1O5URrGNJY5sMS2M4LJ53v7LIhow61iV0) | https://mtsctg77.github.io/MTS-HR-Management-Preview/ |
 | MTS Pachanda Clone | v1.1.2 | [MTS-Pachanda-Clone-v1.1.2.zip](https://drive.google.com/uc?export=download&id=1IuHIa0xPwsPVsLPQCJE383CXlaZRjKq7) | https://mtsctg77.github.io/MTS-Pachanda-Clone-Preview/ |
 | MTS ASPI Clone | v1.0.1 | [MTS-ASPI-Clone-PHP-MySQL-v1.0.1.zip](https://drive.google.com/uc?export=download&id=1_SzuxEpfrw40na8Ns0hOvyvQPfCFPiiO) | https://mtsctg77.github.io/MTS-ASPI-Clone-Preview/ |
-| MTS Tube | v1.1.1 | [MTS-Tube-v1.1.1-Install.zip](https://drive.google.com/uc?export=download&id=1q1_jyWIiCQgOi2IAK_bC19ivPDuVrmpY) | [MTS-TUBE.md](MTS-TUBE.md) |
+| MTS Tube | v1.1.2 | [MTS-Tube-v1.1.2-Install.zip](https://drive.google.com/uc?export=download&id=1pJmQsRhVQ-JW1rT8PeagW2qVjdmLGMq1) | [MTS-TUBE.md](MTS-TUBE.md) |
 | MTS Cinema | v2.0.2 | [MTS-Cinema-v2.0.2.apk](https://drive.usercontent.google.com/download?id=1UwxlrNMXwgmi7Ukl09PfQqnh8ET63s_J&export=download&confirm=t) | [MTS-CINEMA.md](MTS-CINEMA.md) |
 
 Full index with release tag prefixes: [RELEASES.md](RELEASES.md)
