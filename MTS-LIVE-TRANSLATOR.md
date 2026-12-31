@@ -2,9 +2,9 @@
 
 Live voice & text translator for P2P conversation and any social media chatbox (WhatsApp/Messenger/Telegram floating bubble, clipboard & share translate).
 
-- Latest: **v1.1.0** (versionCode 5 — full professional interface redesign: navy/teal premium design with golden accent, rounded cards, 4 bottom tabs Translate/Conversation/History/Settings, no scattered buttons, bubble tap panel, new icon; subscription duration codes 3/6/12/24/36/48/60/72/84/96 months with live countdown, stacking, expiry downgrade, clock guard and Premium Lifetime unchanged)
-- Download (Drive): https://drive.google.com/uc?export=download&id=1CvWl4i6hx_n4eh9SD3QyIXbi3xJgeTEQ
-- Previous: v1.0.2 https://drive.google.com/uc?export=download&id=1ZYinNZ6GlmFGkASOxRKSEHKyIdqTa0eP
+- Latest: **v1.1.1** (versionCode 6 — full professional interface redesign: navy/teal premium design with golden accent, rounded cards, 4 bottom tabs Translate/Conversation/History/Settings, no scattered buttons, bubble round slide toggle switch + tap panel, settings dropdowns, new icon; subscription duration codes 3/6/12/24/36/48/60/72/84/96 months with live countdown, stacking, expiry downgrade, clock guard and Premium Lifetime unchanged)
+- Download (Drive): https://drive.google.com/uc?export=download&id=1Q9OKjZ9uOi_Qow9z5TIjamhQrg7zz7JE
+- Previous: v1.1.0 https://drive.google.com/uc?export=download&id=1CvWl4i6hx_n4eh9SD3QyIXbi3xJgeTEQ
 - Telegram: https://t.me/mtsctg
 - Update tag prefix: `translator-android-v`
 - Version JSON: `mts-live-translator-version.json`
