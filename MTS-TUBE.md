@@ -1,10 +1,16 @@
-# MTS Tube v1.0.0
+# MTS Tube
 
-YouTube-style original video app by MTS Smart Solution: Home, Shorts, Subscriptions, Library, Search, Player, Upload own video, Age restriction, Block ads, Subscription plans.
+Latest: **v1.1.0**
 
-- Download: https://drive.google.com/uc?export=download&id=1ZC_3NH2fDvaYtdyooC-KLU1VmspC1PQz
-- Telegram: https://t.me/mtsctg
+Shorts swipe player, mini-player, Up next autoplay, playlists, notifications, trending, Live placeholder, Create/Upload, PiP, playback speed, quality selector, captions, background play, comments like/reply, account subscription, dark/light theme, age restriction PIN, block ads.
+
+Download: https://drive.google.com/uc?export=download&id=19EU7au5F-eleR6BqN-4_W31b5blOql9T
 
 Developer: Md. Tipu Sultan, +8801828539177
+
 If you trust MTS, You can feel Safe & Secure
-Facebook: www.fb.com/mrmtsctg/ | WhatsApp: www.wa.me/+8801828539177/ | YouTube: www.youtube.com/@mtsctg/ | Telegram: https://t.me/mtsctg
+
+- Facebook: www.fb.com/mrmtsctg/
+- WhatsApp: www.wa.me/+8801828539177/
+- YouTube: www.youtube.com/@mtsctg/
+- Telegram: https://t.me/mtsctg
