@@ -1,9 +1,9 @@
 {
   "app": "MTS Cinema",
   "package": "com.mts.cinema",
-  "versionName": "2.0.3",
-  "versionCode": 6,
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1M0Cnr6e4Di6VC6wrJEAL9dfozY-AXcEi&export=download&confirm=t",
-  "notes": "Duration subscription code (3/6/12/24/36/48/60/72/84/96 মাস) redeem করলেই live countdown শুরু — Subscription page-এ দিন/ঘণ্টা/মিনিট/সেকেন্ড বাকি সময় ও expiry date দেখায়, stacking renewal ও clock guard সহ। ⬆ Update button আগের মতোই।",
+  "versionName": "2.1.0",
+  "versionCode": 7,
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1TZ3S1ItC6x52jzlRSqQHl-BL6AskSpaX&export=download&confirm=t",
+  "notes": "Professional interface redesign: scattered button nei, sob related button section card-e grouped aligned row/grid-e; sob on/off setting round slide toggle switch; maturity/quality/theme/genre dropdown list. Subscription countdown, duration code o Lifetime ager motoi. ⬆ Update button ager motoi.",
   "mandatory": false
 }
