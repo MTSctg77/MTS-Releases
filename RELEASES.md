@@ -14,9 +14,9 @@ Public release repository: https://github.com/MTSctg77/MTS-Releases
 | MTS HR Management | v1.0.9 | `hr-management-v` | [MTS-HR-Management-v1.0.9.zip](https://drive.google.com/uc?export=download&id=1O5URrGNJY5sMS2M4LJ53v7LIhow61iV0) | https://mtsctg77.github.io/MTS-HR-Management-Preview/ |
 | MTS Pachanda Clone | v1.1.2 | `pachanda-v` | [MTS-Pachanda-Clone-v1.1.2.zip](https://drive.google.com/uc?export=download&id=1IuHIa0xPwsPVsLPQCJE383CXlaZRjKq7) | https://mtsctg77.github.io/MTS-Pachanda-Clone-Preview/ |
 | MTS ASPI Clone | v1.0.1 | `aspi-clone-v` | [MTS-ASPI-Clone-PHP-MySQL-v1.0.1.zip](https://drive.google.com/uc?export=download&id=1_SzuxEpfrw40na8Ns0hOvyvQPfCFPiiO) | https://mtsctg77.github.io/MTS-ASPI-Clone-Preview/ |
-| MTS Tube | v1.2.1 | `tube-android-v` | [MTS-Tube-v1.2.1-Install.zip](https://drive.google.com/uc?export=download&id=1NXj8jqtYM5ca12o5q9kiHkf5ZIRX-xhz) | [MTS-TUBE.md](MTS-TUBE.md) |
-| MTS Cinema | v2.1.1 | `cinema-android-v` | [MTS-Cinema-v2.1.1-Install.zip](https://drive.google.com/uc?export=download&id=1TgxXzxyFIA9iBuWXrrPC_3_MHtsXXCbk) | [MTS-CINEMA.md](MTS-CINEMA.md) |
-| MTS Live Translator | v1.1.2 | `translator-android-v` | [MTS-Live-Translator-v1.1.2-Install.zip](https://drive.google.com/uc?export=download&id=13wIieF4Lqnx-mm7fiz2gvVgsuFWlEN2X) | [MTS-LIVE-TRANSLATOR.md](MTS-LIVE-TRANSLATOR.md) |
+| MTS Tube | v1.2.3 | `tube-android-v` | [MTS-Tube-v1.2.3-Install.zip](https://drive.google.com/uc?export=download&id=1QfXImuoS-b-xZIpAWqfMXt1eleawiwH4) | [MTS-TUBE.md](MTS-TUBE.md) |
+| MTS Cinema | v2.1.3 | `cinema-android-v` | [MTS-Cinema-v2.1.3-Install.zip](https://drive.google.com/uc?export=download&id=1ySQ90eUBVH9kXyh_rKNi3qUbSmUZ61cX) | [MTS-CINEMA.md](MTS-CINEMA.md) |
+| MTS Live Translator | v1.1.4 | `translator-android-v` | [MTS-Live-Translator-v1.1.4-Install.zip](https://drive.google.com/uc?export=download&id=1Xx_KGeNiLmdPGoBrg3OMh-YMjzxAHt5V) | [MTS-LIVE-TRANSLATOR.md](MTS-LIVE-TRANSLATOR.md) |
 
 Developer: Md. Tipu Sultan, +8801828539177
 Facebook www.fb.com/mrmtsctg/ | WhatsApp www.wa.me/+8801828539177/ | YouTube www.youtube.com/@mtsctg/ | Telegram https://t.me/mtsctg
