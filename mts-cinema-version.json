@@ -1,9 +1,9 @@
 {
   "app": "MTS Cinema",
   "package": "com.mts.cinema",
-  "versionName": "2.1.1",
-  "versionCode": 8,
-  "apkUrl": "https://drive.google.com/uc?export=download&id=1TgxXzxyFIA9iBuWXrrPC_3_MHtsXXCbk",
-  "notes": "Signed offline subscription code support: long copy-paste code redeem (3-96 months + Lifetime), stacking, live countdown, clock guard, Bengali messages. Previous codes, trial, Update button and professional UI preserved.",
+  "versionName": "2.1.2",
+  "versionCode": 9,
+  "apkUrl": "https://drive.google.com/uc?export=download&id=15m4vkRM24Plt3Vz28PAcrz6_bDXOhwjy",
+  "notes": "App-based individual key security: this app verifies signed codes with its own public key (legacy shared-key codes still work). 3-96 months + Lifetime, stacking, live countdown, clock guard, short codes, trial, Update button and professional UI preserved.",
   "mandatory": false
 }
