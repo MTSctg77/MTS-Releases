@@ -16,15 +16,15 @@ Updated: 2026-12-31
 | Project | Latest version | ⬇️ Direct download | Live preview |
 |---|---|---|---|
 | MTS Universal Downloader | v1.8.5 | [MTS-Universal-Downloader-v1.8.5.zip](https://drive.google.com/uc?export=download&id=1qJ6g2AxAVK5u_JR2NiSscbUOYvG2i-B4) | — |
-| MTS Remote Desktop | v5.9.6 | [MTS-Remote-Desktop-v5.9.6-Install.zip](https://drive.google.com/uc?export=download&id=10mEE-3cxBykuwrJBL0sAnv9yLHciQWGd) | — |
-| MTS Location Hub | v1.3.0 | [MTS-Location-Hub-v1.3.0-Install.zip](https://drive.google.com/uc?export=download&id=1NgioppNd7aMoIdsrtFyU64VCb3NDfN26) | — |
-| MTS Board Books App | v1.3.1 | [MTS-Board-Books-App-v1.3.1-Install.zip](https://drive.google.com/uc?export=download&id=1jLrhk_qwPQkocw1GorzkHtPSguHd5kdB) | — |
+| MTS Remote Desktop | v5.9.9 | [MTS-Remote-Desktop-v5.9.9-Install.zip](https://drive.google.com/uc?export=download&id=1vaF3NrJUSQd42aqTMTQz6Ifgk_ONG2zM) | — |
+| MTS Location Hub | v1.3.3 | [MTS-Location-Hub-v1.3.3-Install.zip](https://drive.google.com/uc?export=download&id=1GR207C7rxKn8GNDOPxFlfduBl0NsBMvZ) | — |
+| MTS Board Books App | v1.3.6 | [MTS-Board-Books-App-v1.3.6-Install.zip](https://drive.google.com/uc?export=download&id=1Fbg2kMhJJ4Vzo4COHKlaMURK6V_gLvXe) | — |
 | MTS HR Management | v1.0.9 | [MTS-HR-Management-v1.0.9.zip](https://drive.google.com/uc?export=download&id=1O5URrGNJY5sMS2M4LJ53v7LIhow61iV0) | https://mtsctg77.github.io/MTS-HR-Management-Preview/ |
 | MTS Pachanda Clone | v1.1.2 | [MTS-Pachanda-Clone-v1.1.2.zip](https://drive.google.com/uc?export=download&id=1IuHIa0xPwsPVsLPQCJE383CXlaZRjKq7) | https://mtsctg77.github.io/MTS-Pachanda-Clone-Preview/ |
 | MTS ASPI Clone | v1.0.1 | [MTS-ASPI-Clone-PHP-MySQL-v1.0.1.zip](https://drive.google.com/uc?export=download&id=1_SzuxEpfrw40na8Ns0hOvyvQPfCFPiiO) | https://mtsctg77.github.io/MTS-ASPI-Clone-Preview/ |
-| MTS Live Translator | v1.1.4 | [MTS-Live-Translator-v1.1.4-Install.zip](https://drive.google.com/uc?export=download&id=1Xx_KGeNiLmdPGoBrg3OMh-YMjzxAHt5V) | [MTS-LIVE-TRANSLATOR.md](MTS-LIVE-TRANSLATOR.md) |
-| MTS Tube | v1.2.3 | [MTS-Tube-v1.2.3-Install.zip](https://drive.google.com/uc?export=download&id=1QfXImuoS-b-xZIpAWqfMXt1eleawiwH4) | [MTS-TUBE.md](MTS-TUBE.md) |
-| MTS Cinema | v2.1.3 | [MTS-Cinema-v2.1.3-Install.zip](https://drive.google.com/uc?export=download&id=1ySQ90eUBVH9kXyh_rKNi3qUbSmUZ61cX) | [MTS-CINEMA.md](MTS-CINEMA.md) |
+| MTS Live Translator | v1.1.3 | [MTS-Live-Translator-v1.1.3-Install.zip](https://drive.google.com/uc?export=download&id=1BRfQ03Lz5arkQUNMMhgM6o7U756cmDKl) | [MTS-LIVE-TRANSLATOR.md](MTS-LIVE-TRANSLATOR.md) |
+| MTS Tube | v1.2.2 | [MTS-Tube-v1.2.2-Install.zip](https://drive.google.com/uc?export=download&id=1HjoNmBJvkrhxeH31Pp4ZYqm3znzF0XCZ) | [MTS-TUBE.md](MTS-TUBE.md) |
+| MTS Cinema | v2.1.2 | [MTS-Cinema-v2.1.2-Install.zip](https://drive.google.com/uc?export=download&id=15m4vkRM24Plt3Vz28PAcrz6_bDXOhwjy) | [MTS-CINEMA.md](MTS-CINEMA.md) |
 
 Full index with release tag prefixes: [RELEASES.md](RELEASES.md)
 
