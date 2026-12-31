@@ -1,11 +1,11 @@
 {
   "app": "MTS Universal Downloader",
   "package": "com.mts.universaldownloader",
-  "versionName": "1.8.5",
-  "version": "1.8.5",
-  "versionCode": 230,
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1e-FDA79M5ectndU8BlhBOU0RGUJqiBms&export=download&confirm=t",
-  "sha256": "56d594b84017719cd03bd55db1b4729c2b29c937a0b983f447666ad77b2f8edb",
-  "notes": "v1.8.5: Home engine self-heal (corrupt yt-dlp auto-repair), Browse WebView crash fix, honest update message, Update source chooser (GitHub/Telegram), single Update button in Settings About section, voice dropdown.",
+  "versionName": "1.8.6",
+  "version": "1.8.6",
+  "versionCode": 240,
+  "apkUrl": "https://drive.usercontent.google.com/download?id=121LXY8xWWEp2TPnMGzzLAHZ8jKOMmQHA&export=download&confirm=t",
+  "sha256": "c3039eeae881f0ab2080bf3489c51a90b449d878c99cc73db9e6254c3f17f62e",
+  "notes": "v1.8.6: duration subscription codes 3/6/12/24/36/48/60/72/84/96 months, redeem starts live countdown (days/hours/minutes/seconds) with expiry date in Settings > Subscription, stacking renewal, Bengali expiry downgrade, clock-tamper guard, Premium Lifetime unchanged.",
   "mandatory": false
 }
