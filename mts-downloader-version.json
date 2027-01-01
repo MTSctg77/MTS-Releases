@@ -1,11 +1,11 @@
 {
   "app": "MTS Universal Downloader",
   "package": "com.mts.universaldownloader",
-  "versionName": "1.9.3",
-  "versionCode": 300,
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1SBI4Fu_6gk_IW5w1mHxX1WXnzu1CAmlz&export=download&confirm=t",
-  "notes": "v1.9.3 (vc300): auto-update installs the direct APK file (not zip) through PackageInstaller session, fixing 'problem parsing the package'; Local browse back button no longer closes the app. Installs over v1.9.2/v1.9.1 keeping data/plan/Lifetime/activation. On v1.9.1 install this once manually; auto update works from v1.9.2.",
+  "versionName": "1.9.4",
+  "versionCode": 310,
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1i9J4VG5HYOFoyfqy93JcZfBJ0n7Q73Y3&export=download&confirm=t",
+  "notes": "v1.9.4 (vc310): ROOT-CAUSE auto-update fix \u2014 Publisher deleted the verified cache update APK while saving a copy to Downloads, so the installer got a deleted file ('problem parsing the package' in v1.9.2/v1.9.3). Now the cache APK is kept for the installer, a missing/empty APK is refused, and a failed Downloads save no longer blocks install. Installs over v1.9.3/v1.9.2 keeping data/plan/Lifetime/activation. IMPORTANT: install v1.9.4 once MANUALLY (the old updater itself was broken); auto update works from v1.9.4 onwards.",
   "mandatory": false,
-  "version": "1.9.3",
-  "sha256": "6850ce33ea73f6b999ae88afa5b7fa0774424e973514dccce552ffc57010eebf"
+  "version": "1.9.4",
+  "sha256": "28fce190f78e5c66c09a1f94556ef581e3c996931d6beb47f94d918ace79d830"
 }
