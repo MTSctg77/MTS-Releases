@@ -4,8 +4,8 @@
   "versionName": "2.0.0",
   "versionCode": 370,
   "apkUrl": "https://drive.usercontent.google.com/download?id=1uyAd9m9Fm-bolYu3Ext_qH2DTfesVUsn&export=download&confirm=t",
-  "notes": "v2.0.0 (vc370): Home video play fix (android_vr progressive merge + candidate fallback); Browse crash fix (WebView UI-thread); Speed/Resolution dropdown beside label; A-B repeat moved to options panel with time pill + progress markers; Interested/Not interested in Home menu. Installs over v1.9.9 keeping data/plan.",
+  "notes": "v2.0.0 (vc370, bot-check fix build): YouTube bot-check fix; Home video play fix (android_vr progressive merge + candidate fallback); Browse crash fix (WebView UI-thread); Speed/Resolution dropdown beside label; A-B repeat moved to options panel with time pill + progress markers; Interested/Not interested in Home menu. Installs over v1.9.9 keeping data/plan.",
   "mandatory": false,
   "version": "2.0.0",
-  "sha256": "593a7f05dd072967bf54859859d71baf9b4589fc73c884441946c2f90b540c47"
+  "sha256": "24413527ab71ed618d869c5966ffcf2dfd1b5ea0b289af1b8d8570e54a5e4dea"
 }
