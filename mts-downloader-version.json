@@ -1,11 +1,11 @@
 {
   "app": "MTS Universal Downloader",
   "package": "com.mts.universaldownloader",
-  "versionName": "1.9.7",
-  "versionCode": 340,
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1UsPR8Frb-eUGluLEuNRDd1OZsvvK9Elt&export=download&confirm=t",
-  "notes": "v1.9.7 (vc340): Telegram plugin embedded in APK (no separate download), QuickJS wired to yt-dlp (--js-runtimes), cache system + one Clear cache button, Download tab icon-only, real Telegram icon, download messages in English, 2K (2560x1440) support, smaller APK 8357433->6869692 bytes. Installs over v1.9.6 keeping data/plan.",
+  "versionName": "1.9.8",
+  "versionCode": 350,
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1U8_kUI2ILOTinn9LVvJQM2SG5TDJ1R1u&export=download&confirm=t",
+  "notes": "v1.9.8 (vc350): download icon button on the player page (portrait + landscape) with quality picker; online play extraction fixed (working player clients, weak-network friendly timeouts); player/download errors in English. Installs over v1.9.7 keeping data/plan.",
   "mandatory": false,
-  "version": "1.9.7",
-  "sha256": "6d26d74d68b7f92864a914469cfc2dd83dce848ba3b50ffda205fb37e32db313"
+  "version": "1.9.8",
+  "sha256": "eb891af7382df8029bedd04fc897ed01ac9aa86e73815659060fbf306639174f"
 }
