@@ -1,11 +1,11 @@
 {
   "app": "MTS Universal Downloader",
   "package": "com.mts.universaldownloader",
-  "versionName": "1.9.5",
-  "versionCode": 320,
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1Wff3IHfuNRQliTBD10yRlG67iSOrTyBp&export=download&confirm=t",
-  "notes": "v1.9.5 (vc320): Local high-resolution crash guard, file-check false diagnosis fix, online extraction 28s timeout+retry, download Preparing watchdog, portrait Related+poster, Browse error/retry, thumbnail cache, duplicate/wrap UI fixes. Installs over v1.9.4 keeping data/plan.",
+  "versionName": "1.9.6",
+  "versionCode": 330,
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1-Uv04k1WIZW3wOA1xa5BMndqrcraQx7N&export=download&confirm=t",
+  "notes": "v1.9.6 (vc330): auto-update installer fix (ACTION_VIEW primary; Samsung PackageInstaller receiver launch was blocked - download finished but installer never opened), crash guards (global handler + player error card), online extraction 15s/32s timeout with Bengali error+Retry, Preparing watchdog 25s, Browse WebView guards. NOTE: v1.9.4 phones must install v1.9.6 once manually. Installs over v1.9.4/v1.9.5 keeping data/plan.",
   "mandatory": false,
-  "version": "1.9.5",
-  "sha256": "6b7314717cff166af6622f0ea418d76df836d8ecf98a48e805bfcb936704f249"
+  "version": "1.9.6",
+  "sha256": "4909647182372c95463188b5f7584671ef2dfcc9c674c3c9ff276e992e4ae6de"
 }
