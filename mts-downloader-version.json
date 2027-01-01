@@ -1,11 +1,11 @@
 {
   "app": "MTS Universal Downloader",
   "package": "com.mts.universaldownloader",
-  "versionName": "1.9.9",
-  "versionCode": 360,
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1Kr3Hhx1HZCZ8NhVEJFTJXZm7CVexVxcN&export=download&confirm=t",
-  "notes": "v1.9.9 (vc360): local player auto-rotate landscape/portrait; MKV playback fix; local Delete; A<>B loop button in control row; icon-only bottom nav; Browse bars hide/show on scroll; update downloads in background with notification progress; incomplete/.part and stream/m3u8 playback with quality menu; CC icon alignment; Local FTP server + Cast/DLNA. Installs over v1.9.8 keeping data/plan.",
+  "versionName": "2.0.0",
+  "versionCode": 370,
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1uyAd9m9Fm-bolYu3Ext_qH2DTfesVUsn&export=download&confirm=t",
+  "notes": "v2.0.0 (vc370): Home video play fix (android_vr progressive merge + candidate fallback); Browse crash fix (WebView UI-thread); Speed/Resolution dropdown beside label; A-B repeat moved to options panel with time pill + progress markers; Interested/Not interested in Home menu. Installs over v1.9.9 keeping data/plan.",
   "mandatory": false,
-  "version": "1.9.9",
-  "sha256": "d346991e3fa10505c59bdac77672580b81727e4c909e5504870d37940f545dfa"
+  "version": "2.0.0",
+  "sha256": "593a7f05dd072967bf54859859d71baf9b4589fc73c884441946c2f90b540c47"
 }
