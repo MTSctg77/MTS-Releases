@@ -1,0 +1,9 @@
+{
+  "app": "MTS Remote Desktop",
+  "package": "com.mtssmartsolution.remotedesktop",
+  "versionName": "5.10.0",
+  "versionCode": 35,
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1K6Isx5ZYimJ5JvvwbFdSMD_CRyQ6PK8z&export=download&confirm=t",
+  "notes": "Contact Activation (no server): app creates a Device Registration Code, send it to Sir on WhatsApp, paste the Activation Code to start the plan with live countdown; reinstall on same device/Gmail restores the plan. Shared-key codes, Lifetime, trial and professional UI preserved.",
+  "mandatory": false
+}

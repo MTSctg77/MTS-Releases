@@ -1,9 +1,9 @@
 {
   "app": "MTS Cinema",
   "package": "com.mts.cinema",
-  "versionName": "2.1.4",
-  "versionCode": 11,
-  "apkUrl": "https://drive.usercontent.google.com/download?id=18CejRzKwBsWURS09BriIikeAIRsxTZNt&export=download&confirm=t",
-  "notes": "Update parse-error fix: downloaded update file is validated as a real newer MTS Cinema APK before install, Drive links auto-fixed, GitHub/Telegram update choice. UI fixes: top bar plan pill no longer clipped, hero duplicate ghost text removed, Top 10 tiles show title + number badge. Shared-key codes, countdown, Lifetime, trial and professional UI preserved.",
+  "versionName": "2.2.0",
+  "versionCode": 12,
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1VXlxiSdfTMAYcode6SZKyYNCjBu7Rjvr&export=download&confirm=t",
+  "notes": "Contact Activation (no server): app creates a Device Registration Code, send it to Sir on WhatsApp, paste the Activation Code to start the plan with live countdown; reinstall on same device/Gmail restores the plan. Shared-key codes, Lifetime, trial and professional UI preserved.",
   "mandatory": false
 }

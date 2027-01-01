@@ -1,11 +1,11 @@
 {
   "app": "MTS Universal Downloader",
   "package": "com.mts.universaldownloader",
-  "versionName": "1.8.10",
-  "version": "1.8.10",
-  "versionCode": 280,
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1YMS2LN8v4iqdbdXLnbyL-6jKx3PZ2vZn&export=download&confirm=t",
-  "sha256": "d75adc3d0884627c0300451a2fd6106326502801107dc39a3ad29f12c4b28564",
-  "notes": "Update install fix: apkUrl points at the direct APK with APK SHA-256 (was install ZIP, caused 'problem parsing the package'); app now also extracts APK from install ZIP and rejects bad downloads with a Bengali message. VLC player, category pages, Server Setup, signed codes, Lifetime, countdown preserved.",
-  "mandatory": false
+  "versionName": "1.9.1",
+  "versionCode": 281,
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1VmdtJ4dUT3EaFrusUD5XSMF2O8e9Zx4K&export=download&confirm=t",
+  "notes": "Correction merge v1.9.1 (vc281): v1.8.10 update-install fix + Contact Activation (no server). Installs over v1.8.10 and v1.9.0 keeping data/plan. App creates a Device Registration Code, send it to Sir on WhatsApp, paste the Activation Code to start the plan with live countdown; reinstall on same device/Gmail restores the plan. Client App ID, Sync/Status Code, Lifetime, trial and professional UI preserved.",
+  "mandatory": false,
+  "version": "1.9.1",
+  "sha256": "1dfdce9e0f040330d4e7470c8af3e3d212db9c54be4ec5dbd1ab129daea6646d"
 }

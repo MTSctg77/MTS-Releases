@@ -1,9 +1,9 @@
 {
   "app": "MTS Live Translator",
   "package": "com.mts.translator",
-  "versionName": "1.1.4",
-  "versionCode": 9,
-  "apkUrl": "https://drive.google.com/uc?export=download&id=1Xx_KGeNiLmdPGoBrg3OMh-YMjzxAHt5V",
-  "notes": "Corrective: ONE shared MTS key: all MTS apps verify signed codes with the same shared public key; the appId inside the signed payload prevents cross-app use. Existing shared-key codes, 3-96 months + Lifetime, stacking, live countdown, clock guard, short codes, trial, Update button and professional UI preserved.",
+  "versionName": "1.2.0",
+  "versionCode": 10,
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1M1xc_X8QvOoHGTKPh1wDgeyB5vlv9_tb&export=download&confirm=t",
+  "notes": "Contact Activation (no server): app creates a Device Registration Code, send it to Sir on WhatsApp, paste the Activation Code to start the plan with live countdown; reinstall on same device/Gmail restores the plan. Shared-key codes, Lifetime, trial and professional UI preserved.",
   "mandatory": false
 }

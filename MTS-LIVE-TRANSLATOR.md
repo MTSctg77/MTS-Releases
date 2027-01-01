@@ -2,8 +2,8 @@
 
 Live voice & text translator for P2P conversation and any social media chatbox (WhatsApp/Messenger/Telegram floating bubble, clipboard & share translate).
 
-- Latest: **v1.1.4** (versionCode 6 — full professional interface redesign: navy/teal premium design with golden accent, rounded cards, 4 bottom tabs Translate/Conversation/History/Settings, no scattered buttons, bubble round slide toggle switch + tap panel, settings dropdowns, new icon; subscription duration codes 3/6/12/24/36/48/60/72/84/96 months with live countdown, stacking, expiry downgrade, clock guard and Premium Lifetime unchanged)
-- Download (Drive): https://drive.google.com/uc?export=download&id=1Xx_KGeNiLmdPGoBrg3OMh-YMjzxAHt5V
+- Latest: **v1.2.0** (versionCode 10 — Contact Activation (no server): app creates a Device Registration Code, send it to Sir on WhatsApp, paste the Activation Code to start the plan with live countdown; reinstall on same device/Gmail restores the plan. Shared-key codes, Lifetime, trial and professional UI preserved.)
+- Download (Drive): https://drive.usercontent.google.com/download?id=1u-W8lUBtDrhdERXJB6mqFz0AEFnLi6-6&export=download&confirm=t
 - Previous: v1.1.0 https://drive.google.com/uc?export=download&id=1CvWl4i6hx_n4eh9SD3QyIXbi3xJgeTEQ
 - Telegram: https://t.me/mtsctg
 - Update tag prefix: `translator-android-v`

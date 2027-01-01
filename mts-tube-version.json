@@ -1,0 +1,9 @@
+{
+  "app": "MTS Tube",
+  "package": "com.mts.tube",
+  "versionName": "1.3.0",
+  "versionCode": 10,
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1zpv4i_txTajicpzZr7odGsin3A2lO76w&export=download&confirm=t",
+  "notes": "Contact Activation (no server): app creates a Device Registration Code, send it to Sir on WhatsApp, paste the Activation Code to start the plan with live countdown; reinstall on same device/Gmail restores the plan. Shared-key codes, Lifetime, trial and professional UI preserved.",
+  "mandatory": false
+}
