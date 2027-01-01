@@ -1,11 +1,11 @@
 {
   "app": "MTS Universal Downloader",
   "package": "com.mts.universaldownloader",
-  "versionName": "1.9.8",
-  "versionCode": 350,
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1U8_kUI2ILOTinn9LVvJQM2SG5TDJ1R1u&export=download&confirm=t",
-  "notes": "v1.9.8 (vc350): download icon button on the player page (portrait + landscape) with quality picker; online play extraction fixed (working player clients, weak-network friendly timeouts); player/download errors in English. Installs over v1.9.7 keeping data/plan.",
+  "versionName": "1.9.9",
+  "versionCode": 360,
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1Kr3Hhx1HZCZ8NhVEJFTJXZm7CVexVxcN&export=download&confirm=t",
+  "notes": "v1.9.9 (vc360): local player auto-rotate landscape/portrait; MKV playback fix; local Delete; A<>B loop button in control row; icon-only bottom nav; Browse bars hide/show on scroll; update downloads in background with notification progress; incomplete/.part and stream/m3u8 playback with quality menu; CC icon alignment; Local FTP server + Cast/DLNA. Installs over v1.9.8 keeping data/plan.",
   "mandatory": false,
-  "version": "1.9.8",
-  "sha256": "eb891af7382df8029bedd04fc897ed01ac9aa86e73815659060fbf306639174f"
+  "version": "1.9.9",
+  "sha256": "d346991e3fa10505c59bdac77672580b81727e4c909e5504870d37940f545dfa"
 }
