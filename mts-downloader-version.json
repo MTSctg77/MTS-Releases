@@ -1,11 +1,11 @@
 {
   "app": "MTS Universal Downloader",
   "package": "com.mts.universaldownloader",
-  "versionName": "1.9.1",
-  "versionCode": 281,
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1VmdtJ4dUT3EaFrusUD5XSMF2O8e9Zx4K&export=download&confirm=t",
-  "notes": "Correction merge v1.9.1 (vc281): v1.8.10 update-install fix + Contact Activation (no server). Installs over v1.8.10 and v1.9.0 keeping data/plan. App creates a Device Registration Code, send it to Sir on WhatsApp, paste the Activation Code to start the plan with live countdown; reinstall on same device/Gmail restores the plan. Client App ID, Sync/Status Code, Lifetime, trial and professional UI preserved.",
+  "versionName": "1.9.2",
+  "versionCode": 290,
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1Cir2QKhGeV0073VMv28cK1n2_-f2-HWg&export=download&confirm=t",
+  "notes": "v1.9.2 (vc290): update Same-package fix with Bengali guidance, PiP full-size real aspect, VLC-style player + portrait Related page, faster Preparing/online play, downloaded MKV crash fix, new Local tab for phone video/audio, Settings duplicates removed, About social links. Installs over v1.9.1 keeping data/plan/Lifetime/activation.",
   "mandatory": false,
-  "version": "1.9.1",
-  "sha256": "1dfdce9e0f040330d4e7470c8af3e3d212db9c54be4ec5dbd1ab129daea6646d"
+  "version": "1.9.2",
+  "sha256": "0021c84f5e8abb0ed26710242ff1d7d89a2a42a981eeb0e5a8cab6b9c9409455"
 }
