@@ -1,11 +1,11 @@
 {
   "app": "MTS Universal Downloader",
   "package": "com.mts.universaldownloader",
-  "versionName": "1.9.6",
-  "versionCode": 330,
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1-Uv04k1WIZW3wOA1xa5BMndqrcraQx7N&export=download&confirm=t",
-  "notes": "v1.9.6 (vc330): auto-update installer fix (ACTION_VIEW primary; Samsung PackageInstaller receiver launch was blocked - download finished but installer never opened), crash guards (global handler + player error card), online extraction 15s/32s timeout with Bengali error+Retry, Preparing watchdog 25s, Browse WebView guards. NOTE: v1.9.4 phones must install v1.9.6 once manually. Installs over v1.9.4/v1.9.5 keeping data/plan.",
+  "versionName": "1.9.7",
+  "versionCode": 340,
+  "apkUrl": "https://drive.usercontent.google.com/download?id=1UsPR8Frb-eUGluLEuNRDd1OZsvvK9Elt&export=download&confirm=t",
+  "notes": "v1.9.7 (vc340): Telegram plugin embedded in APK (no separate download), QuickJS wired to yt-dlp (--js-runtimes), cache system + one Clear cache button, Download tab icon-only, real Telegram icon, download messages in English, 2K (2560x1440) support, smaller APK 8357433->6869692 bytes. Installs over v1.9.6 keeping data/plan.",
   "mandatory": false,
-  "version": "1.9.6",
-  "sha256": "4909647182372c95463188b5f7584671ef2dfcc9c674c3c9ff276e992e4ae6de"
+  "version": "1.9.7",
+  "sha256": "6d26d74d68b7f92864a914469cfc2dd83dce848ba3b50ffda205fb37e32db313"
 }
