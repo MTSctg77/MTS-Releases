@@ -1,11 +1,11 @@
 {
   "app": "MTS Universal Downloader",
   "package": "com.mts.universaldownloader",
-  "versionName": "2.0.1",
-  "versionCode": 380,
-  "apkUrl": "https://drive.usercontent.google.com/download?id=1oxG6bgHXccSSU2vmg0pSnDjACipiCfaP&export=download&confirm=t",
-  "notes": "v2.0.1 (vc380): Background update download fix — update APK now downloads in the background and installs reliably. From v1.9.9, install this version manually once; data/plan are kept.",
+  "versionName": "2.0.2",
+  "versionCode": 390,
+  "apkUrl": "https://drive.usercontent.google.com/download?id=12bcV9u91N8EwljUcDtF7Izih9z4fs1gZ&export=download&confirm=t",
+  "notes": "v2.0.2 (vc390): Home video play fix — direct InnerTube extraction works on VPN (combined file + HLS), yt-dlp and embed web player fallbacks, max 3 attempts. PiP Previous/Next buttons. Data/plan are kept.",
   "mandatory": false,
-  "version": "2.0.1",
-  "sha256": "af08294b29b5ad66dbd675a44de6f5e81fee2f3536a801b5b176bef31137039a"
+  "version": "2.0.2",
+  "sha256": "9acb1362961ee44715d1dcd2596b883092fe69f663484ccf29ca1c9a55c58dba"
 }
